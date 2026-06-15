@@ -1,5 +1,5 @@
 # CMCG-Net
-Indepth Integration of Multi-Granularity Features Network
+Cross-Modal and Cross-Granularity Network
 
 # Enviroments
 1. Basic environment configuration<br><br>python 3.9, pytorch 2.1.1, torchvision 0.16.1<br><br>Other basic packages can be run directly
